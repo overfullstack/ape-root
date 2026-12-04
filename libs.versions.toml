@@ -1,7 +1,7 @@
 [versions]
 jdk = "25"
 kotlin = "2.5.0"
-moshix = "0.38.0"
+moshix = "0.39.1"
 http4k = "6.61.0.0"
 immutables = "2.12.3"
 arrow = "2.3.0.1"
